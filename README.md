@@ -1,12 +1,11 @@
-# co-look
+# co-look · anqi's branch
 
-harvard gsd mde studio, fall 2026. co-look is a handlebar lidar and camera unit for cyclists, a phone app that turns what it records into reports, and a dashboard where the city reads them.
+harvard gsd mde studio, fall 2026. this branch holds the newest build of both ends in one site: the rider's phone app (`#/m`) and the city's desk (`#/city`), with the cover at `#/`. it is the version on the claude.ai artifact, v41 (dec 14, 2026).
 
-- **[the phone app →](https://anqiwang-dev.github.io/co-look/)**: on a laptop it opens inside a phone frame; on a phone it opens full screen.
-- **[the city's dashboard →](https://anqiwang-dev.github.io/co-look/city.html)**: the planner's screen, for a laptop or desktop.
+- **riders:** https://anqiwang-dev.github.io/co-look-rider/
+- **the city:** https://anqiwang-dev.github.io/co-look-city/
+- `main` still serves the v32 site at https://anqiwang-dev.github.io/co-look/.
 
-this repo holds only the built website (plain html, css, js and data, served by github pages). the source is in the studio repo.
+new in v41: photo and sketch bubbles on the maps in place of coloured dots, one river and the city's own ground on every map (the map no longer breaks off when you zoom out), a calmer report tab, riders' photos on the community map, new medals each cut to its own shape, the unit's inside as the team's real exploded render, and "watch a demo" beside the devices.
 
-- the three rides are real rides around putnam avenue, cambridge, recorded by the unit on nov 9 and nov 15, 2026. every camera photo here has faces and number plates blurred.
-- other riders, their reports, names and faces, and everything the city does on the dashboard are samples, made up for the studio, and labelled "sample" in the app.
-- what you do in the app (reports, ticks, thumbs up) stays in your own browser.
+the three rides are real rides around putnam avenue, cambridge (nov 9 and nov 15, 2026); every camera photo has faces and number plates blurred. other riders, their reports and everything the city does are samples, labelled "sample" in the app. the source is on `main` of the two repos above.
