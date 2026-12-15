@@ -1,6 +1,6 @@
 # co-look · anqi's branch
 
-harvard gsd mde studio, fall 2026. this branch holds the newest build of both ends in one site: the rider's phone app (`#/m`) and the city's desk (`#/city`), with the cover at `#/`. it is the version on the claude.ai artifact, v41 (dec 14, 2026).
+harvard gsd mde studio, fall 2026. this branch holds the newest build of both ends in one site: the rider's phone app (`#/m`) and the city's desk (`#/city`), with the cover at `#/`. it is v42 (dec 14, 2026): v41, made cleaner and colour coded, the unit as renders only.
 
 - **riders:** https://anqiwang-dev.github.io/co-look-rider/
 - **the city:** https://anqiwang-dev.github.io/co-look-city/
