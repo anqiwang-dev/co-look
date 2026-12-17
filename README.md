@@ -1,6 +1,6 @@
 # co-look
 
-harvard gsd mde studio, fall 2026. co-look is a handlebar lidar and camera unit for cyclists, a phone app that turns what it records into reports, and a dashboard where the city reads them.
+harvard mde studio, fall 2026. co-look is a handlebar lidar and camera unit for cyclists, a phone app that turns what it records into reports, and a dashboard where the city reads them.
 
 - **[the phone app →](https://anqiwang-dev.github.io/co-look/)**: on a laptop it opens inside a phone frame; on a phone it opens full screen.
 - **[the city's dashboard →](https://anqiwang-dev.github.io/co-look/city.html)**: the planner's screen, for a laptop or desktop.
