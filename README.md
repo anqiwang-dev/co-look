@@ -4,7 +4,6 @@ harvard gsd mde studio, fall 2026. co-look is a handlebar lidar and camera unit 
 
 - **[the phone app →](https://anqiwang-dev.github.io/co-look/)**: on a laptop it opens inside a phone frame; on a phone it opens full screen.
 - **[the city's dashboard →](https://anqiwang-dev.github.io/co-look/city.html)**: the planner's screen, for a laptop or desktop.
-- **[for palantir show and tell →](https://anqiwang-dev.github.io/co-look/palantir/)**: the newest version (dec 15, 2026), both ends in one clickable page, with a film of every screen. it is one html file (`palantir/index.html`, 25 mb), so it also works downloaded, offline.
 
 this repo holds only the built website (plain html, css, js and data, served by github pages). the source is in the studio repo.
 
